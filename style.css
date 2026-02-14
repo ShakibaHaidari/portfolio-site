@@ -1,0 +1,302 @@
+html,body{
+    box-sizing: border-box;
+}
+body{
+    background-color: #faf8d8dc;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 15px;
+}
+.name p{
+    letter-spacing: 1px;
+    font-size: 20px;
+    color:midnightblue;
+    font-weight: bold;
+}
+.contactNav a{
+    text-decoration: none;
+    color: midnightblue;
+    padding-left: 30px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.contactNav{
+    margin-top: 15px;
+}
+.social img{
+    
+}
+.header{
+    display: flex;
+    justify-content: space-around;
+}
+.text-heading{
+    margin-top: 8rem;
+    color: midnightblue;
+    line-height: 10px;
+}
+.text-heading p{
+    font-size: 16px;
+}
+.text-heading h1{
+    font-size: 80px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.image-heading{
+    margin-top: 7rem;
+     position: relative;
+    display: inline-block;
+    padding-right: 2rem;
+}
+.image-heading img{
+    width: 370px;
+    height: 370px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #552618ea;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.decor {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    color: #806400;
+    font-size: 25px;
+    font-weight: bold;
+  }
+  .link-resume a{
+    text-decoration: none;
+    background-color: #f2dc5ecd ;
+    padding: 15px 40px;
+    border:2px solid #806400;
+    border-radius: 6px;
+    font-weight: bold;
+    color: midnightblue;
+  }
+  .link-resume{
+    padding-top: 40px;
+  }
+  .link-resume a:hover{
+    background-color: #fffda5;
+  }
+
+  .about{
+    width: 600px;
+    margin-top: 15rem;
+    padding-left: 5rem;
+  }
+  .about h2{
+    color: #f2dc5ecd;
+    font-size: 70px;
+    line-height: 0px;
+  }
+  .about p{
+    color: midnightblue;
+  }
+
+  .timeline ul {
+  list-style: none;
+  width: 800px;
+  padding-left: 20rem;
+  margin-top: 6rem;
+}
+
+.timeline li {
+  margin-bottom: 30px;
+  position: relative;
+  padding-left: 25px;
+  color: midnightblue;
+}
+
+.timeline li::before {
+  content: "•";
+  color: midnightblue; /* dark blue bullet */
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.timeline .year {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.timeline p {
+  margin: 0;
+  line-height: 1.6;
+  color:midnightblue;
+}
+.work h2{
+    font-size: 70px;
+    color: #f2dc5ecd;
+    line-height: 0;
+}
+.work p{
+    color: midnightblue;
+}
+.work{
+    margin-top: 13rem;
+    padding-left: 5rem;
+    width: 600px;
+}
+.caseStudy{
+    display: flex;
+    justify-content: center;
+    margin-top: 6rem;
+    padding-left: 4rem;
+    gap: 7rem;
+}
+.textCase p{
+    margin-top: 2rem;
+    width: 500px;
+    color: midnightblue;
+}
+.img p{
+    line-height: 0;
+    font-size: 12px;
+    color: midnightblue;
+}
+.img img{
+    width: 500px;
+}
+.contactimgtext{
+    display: flex;
+    justify-content: space-around;
+    gap: 4rem;
+    padding-left: 5rem;
+    margin-top: 3rem;
+}
+.textContact p{
+   color: midnightblue;
+}
+.textContact{
+    padding-right: 4rem;
+}
+.contact h2{
+    padding-left: 9rem;
+    color:#f2dc5ecd ;
+    font-size: 60px;
+}
+.contact{
+    margin-top: 10rem;
+    padding-bottom: 3rem;
+}
+
+/* Hamburger button */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: midnightblue;
+}
+
+/*resposive*/ 
+
+/* Tablet (iPad) */
+@media (max-width: 1024px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text-heading {
+        margin-top: 6rem;
+    }
+    .link-resume{
+        margin-top: 3rem;
+    }
+
+    .image-heading {
+        margin-top: 8rem;
+    }
+    .decor{
+        top: 15px;
+        right: 17rem;
+    }
+
+    .about, .work {
+        width: 90%;
+        padding-left: 4rem;
+    }
+
+    .timeline ul {
+        width: 90%;
+        padding-left: 4rem;
+    }
+
+    .caseStudy {
+        flex-direction: column;
+        gap: 4rem;
+        padding-right: 4rem;
+    }
+
+    .img img, .textCase p {
+        width: 100%;
+    }
+
+    .contactimgtext {
+        flex-direction: column;
+        padding-left: 4rem;
+    }
+}
+
+/* Mobile */
+@media (min-width: 375px) and (max-width: 768px) {
+    .navigation {
+        flex-wrap: wrap;
+    }
+    body{
+        width: 600px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .contactNav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        background: #faf8d8dc;
+        padding: 10px 0;
+    }
+     .contactNav.show {
+        display: flex;
+  }
+
+    .contactNav a {
+        padding: 10px;
+        display: block;
+        text-align: center;
+    }
+
+    .header h1 {
+        font-size: 50px;
+    }
+    .image-heading{
+       padding-left: 3rem;
+      
+    }
+    .image-heading img {
+        width: 300px;
+        height: 300px;
+    }
+
+    .about h2, .work h2, .contact h2 {
+        font-size: 40px;
+    }
+    .imgContact img{
+        width: 20rem;
+    }
+    .work, .about , .contact{
+        padding:0;
+        padding-left: 10px;
+    }
+    
+}
